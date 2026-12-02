@@ -1,0 +1,4 @@
+# Update Counter You are given an integer counter. Perform the following operation
+a = int(input())
+a=(a+5)*2-3
+print(a)
