@@ -1,0 +1,15 @@
+#ATM Withdrawal System
+
+acc_blance=int(input())
+withdrw=int(input())
+bal=acc_blance-withdrw
+if(withdrw<=0):
+  print("Invalid withdrawal amount")
+elif(withdrw%100!=0):
+  print("Withdrawal amount must be a multiple of 100")
+elif(acc_blance<withdrw):
+  print("Insufficient balance")
+elif(bal<1000):
+  print("Minimum balance of Rs. 1000 must be maintained")
+else:
+  print("Remaining Balance:",bal)
