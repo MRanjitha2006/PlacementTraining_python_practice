@@ -1,0 +1,14 @@
+tot_amt = int(input())
+if tot_amt > 10000:
+    dist = (tot_amt * 20) / 100
+elif tot_amt >= 5000:
+    dist = (tot_amt * 10) / 100
+elif tot_amt >= 2000:
+    dist = (tot_amt * 5) / 100
+else:
+    dist = 0
+print(f"Discount Amount: {dist:.2f}")
+print(f"Final Bill: {tot_amt-dist:.2f}")
+
+  
+  
