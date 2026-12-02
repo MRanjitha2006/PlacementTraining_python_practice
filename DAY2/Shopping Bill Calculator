@@ -1,0 +1,8 @@
+#  Shopping Bill Calculator
+
+price1 = float(input("Enter the price of product 1: "))
+price2 = float(input("Enter the price of product 2: "))
+total = price1 + price2
+print("Total Bill:", total)
+print("Higher Price:", max(price1, price2))
+print("Lower Price:", min(price1, price2))
