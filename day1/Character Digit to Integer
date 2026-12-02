@@ -1,0 +1,5 @@
+# Character Digit to Integer
+
+ch = input()
+num = int(ch)
+print(num)
