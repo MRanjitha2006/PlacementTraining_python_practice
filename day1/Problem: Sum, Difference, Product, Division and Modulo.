@@ -1,0 +1,19 @@
+# Problem: Sum, Difference, Product, Division and Modulo.
+
+a,b=map(int,input().split())
+sum=a+b
+print(sum)
+difference=a-b
+print(difference)
+product=a*b
+print(product)
+if a<0 or b<0:
+  quotient=(abs(a)//abs(b)*-1)
+else:
+  quotient=(a//b)
+print(quotient)
+if a<0 or b<0:
+  remainder=(abs(a)%abs(b)*-1) 
+else:
+  remainder=(a%b)
+print(remainder)
