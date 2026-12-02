@@ -1,0 +1,7 @@
+#Handling Mixed Inputs
+#first an integer, and then a sentence on the next line.
+
+a=int(input())
+b=input()
+print(a)
+print(b)
