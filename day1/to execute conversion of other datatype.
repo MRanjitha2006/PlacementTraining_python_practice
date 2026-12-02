@@ -1,0 +1,4 @@
+# ASCII to execute conversion of other datatype.
+n = int(input())
+ch = chr(n)
+print(ch)
