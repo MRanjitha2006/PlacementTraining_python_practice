@@ -1,0 +1,5 @@
+# Delivery Distance Calculator
+
+distance = float(input("Enter delivery distance: "))
+whole_distance = int(distance)
+print("Whole Number Distance:", whole_distance)
