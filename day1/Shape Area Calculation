@@ -1,0 +1,12 @@
+#Shape Area Calculation
+
+a=int(input())
+l=int(input())
+b=int(input())
+r=int(input())
+B=int(input())
+h=int(input())
+print("Area of Square=",a*a,sep="")
+print("Area of Rectangle=",l*b,sep="")
+print(f"Area of Circle={(3.14*r**2):.2f}",sep="")
+print("Area of Triangle=",int(0.5*B*h),sep="")
