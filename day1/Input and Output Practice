@@ -1,0 +1,11 @@
+# Input and Output Practice
+  num1 = int(input())
+num2 = float(input())
+char = input()
+num3 = int(input())
+num4 = float(input())
+print(num1)
+print(num2)
+print(char)
+print(num3)
+print(num4)
