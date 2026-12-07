@@ -1,0 +1,15 @@
+# Bank Interest Calculation
+
+deposit = float(input())
+if deposit > 500000:
+    rate = 8
+elif deposit >= 200000:
+    rate = 6
+elif deposit >= 50000:
+    rate = 4
+else:
+    rate = 2
+interest = (deposit * rate) / 100
+maturity = deposit + interest
+print("Annual Interest: Rs. {:.2f}".format(interest))
+print("Maturity Amount: Rs. {:.2f}".format(maturity))
