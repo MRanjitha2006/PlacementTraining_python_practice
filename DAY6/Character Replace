@@ -1,0 +1,7 @@
+# Character Replace
+
+
+string=input()
+a=input()
+r=input()
+print(string.replace(a,r))
