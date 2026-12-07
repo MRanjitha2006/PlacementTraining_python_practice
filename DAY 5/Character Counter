@@ -1,0 +1,22 @@
+# Character Counter
+
+
+str1=input()
+ucount=0
+lcount=0
+dcount=0
+scount=0
+for i in str1:
+  if i.isupper():
+    ucount+=1
+  elif i.islower():
+    lcount+=1
+  elif i.isdigit():
+    dcount+=1
+  else:
+    scount+=1
+print(ucount)
+print(lcount)
+print(dcount)
+print(scount)
+
