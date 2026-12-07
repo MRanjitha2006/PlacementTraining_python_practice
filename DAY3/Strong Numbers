@@ -1,0 +1,17 @@
+# Strong Numbers
+
+L, R = map(int, input().split())
+fact = [1] * 10
+for i in range(1, 10):
+    fact[i] = fact[i - 1] * i
+result = []
+for num in range(L, R + 1):
+    total = 0
+    for digit in str(num):
+        total += fact[int(digit)]
+    if total == num:
+        result.append(num)
+if len(result) > 0:
+    print(*result)
+else:
+    print(-1)
