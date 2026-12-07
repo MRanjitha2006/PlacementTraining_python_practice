@@ -1,0 +1,10 @@
+# Character Count with using inbuild method
+
+
+string=input()
+char=input()
+count=0
+for ch in string:
+  if char==ch:
+    count+=1
+print(count)
