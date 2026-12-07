@@ -1,0 +1,11 @@
+# Parking Fee Calculation
+
+
+n=int(input())
+if n<=2:
+    fee=n*30
+elif n<=5:
+    fee=60+(n-2)*50
+else:
+    fee=60+150+(n-5)*40
+print("Parking Fee: Rs.",fee)
