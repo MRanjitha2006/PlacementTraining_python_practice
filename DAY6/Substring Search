@@ -1,0 +1,8 @@
+# Substring Search
+
+text=input()
+pattern=input()
+if pattern in text:
+  print("YES")
+else:
+  print("NO")
