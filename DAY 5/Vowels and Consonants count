@@ -1,0 +1,14 @@
+# Vowels and Consonants count
+
+
+n= input()
+vl=0
+con=0
+vowel=['a','e','i','o','u']
+for r in n:
+  if r.isalpha():
+    if r.lower()in vowel:
+      vl+=1
+    else:
+      con+=1
+print(vl,con)
