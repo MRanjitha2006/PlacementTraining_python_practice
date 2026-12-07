@@ -1,0 +1,4 @@
+# String Reverse
+
+string=input()
+print(string[::-1])
