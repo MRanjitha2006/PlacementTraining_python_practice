@@ -1,0 +1,19 @@
+# ASCII Converter
+
+
+t=int(input())
+for i in range(t):
+    op=input()
+    s=input()
+    if op=="ENCODE":
+        result=[]
+        for ch in s:
+            result.append(str(ord(ch)))
+        print(" ".join(result))
+
+    elif op=="DECODE":
+        nums=s.split()
+        result=""
+        for n in nums:
+            result+=chr(int(n))
+        print(result)
