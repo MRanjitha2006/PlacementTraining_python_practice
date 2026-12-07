@@ -1,0 +1,16 @@
+# Digit Frequency
+
+
+
+
+n = input()
+max_count = 0
+result = 0
+for i in range(10):
+    count = n.count(str(i))
+
+    if count > max_count:
+        max_count = count
+        result = i
+
+print(result)
