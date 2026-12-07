@@ -1,0 +1,15 @@
+# Armstrong Number
+
+num=int(input())
+t=num
+count=0
+while num>0:
+  num=num//10
+  count=count+1
+num=t
+armstno=0
+while num>0:
+  digit=num%10
+  armstno=armstno+(digit**count)
+  num=num//10
+print("Armstrong Number" if (t==armstno) else "Not Armstrong Number")
