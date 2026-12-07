@@ -1,0 +1,14 @@
+# Employee Attendance Eligibility
+
+total = int(input())
+present = int(input())
+percentage = (present / total) * 100
+print("Attendance Percentage: {:.2f}%".format(percentage))
+if percentage >= 95:
+    print("Excellent Attendance")
+elif percentage >= 85:
+    print("Good Attendance")
+elif percentage >= 75:
+    print("Eligible for Examination")
+else:
+    print("Not Eligible")
