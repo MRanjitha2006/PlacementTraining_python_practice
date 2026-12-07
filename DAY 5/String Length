@@ -1,0 +1,7 @@
+# String Length
+
+string=input()
+count=0
+for ch in string:
+  count+=1
+print(count)
