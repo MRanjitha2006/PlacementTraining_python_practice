@@ -1,0 +1,9 @@
+# Print a Matrix
+
+row_size,col_Size=map(int,input().split())
+two_dli=[]
+for row in range(0,row_size):
+  one_dlist=list(map(int,input().split()))
+  two_dli.append(one_dlist)
+for row in two_dli:
+  print(*row)
