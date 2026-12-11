@@ -1,0 +1,16 @@
+# Grade Classification
+
+n = int(input())
+students = {}
+passed = set()
+failed = set()
+for i in range(n):
+    name, mark = input().split()
+    students[name] = int(mark)
+for name, mark in students.items():
+    if mark >= 50:
+        passed.add(name)
+    else:
+        failed.add(name)
+print("Passed: {" + ", ".join("'" + name + "'" for name in sorted(passed)) + "}")
+print("Failed: {" + ", ".join("'" + name + "'" for name in sorted(failed)) + "}")
