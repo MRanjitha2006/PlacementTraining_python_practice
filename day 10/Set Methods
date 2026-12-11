@@ -1,0 +1,13 @@
+# Set Methods
+
+
+n=set(map(int,input().split()))
+a=int(input())
+b=int(input())
+c=int(input())
+n.add(a)
+n.remove(b)
+n.discard(c)
+print(*sorted(n))
+n.pop()
+print(len(n))
