@@ -1,0 +1,15 @@
+# Set Operations
+
+
+n=int(input())
+a=set(map(int,input().split()))
+m=int(input())
+b=set(map(int,input().split()))
+u=a|b
+i=a&b
+di=a-b
+sym_diference=a^b
+print("Union:",*u)
+print("Intersection:",*i)
+print("Difference (A - B):",*di)
+print("Symmetric difference:",*sym_diference)
