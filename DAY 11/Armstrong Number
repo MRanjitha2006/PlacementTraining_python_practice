@@ -1,0 +1,35 @@
+# Armstrong Number
+
+def count_digits(n):
+    count = 0
+    if n == 0:
+        return 1
+    while n > 0:
+        count += 1
+        n //= 10
+    return count
+
+def power(a, b):
+    result = 1
+    for i in range(b):
+        result *= a
+    return result
+
+def is_armstrong(n):
+    digits = count_digits(n)
+    temp = n
+    total = 0
+
+    while temp > 0:
+        digit = temp % 10
+        total += power(digit, digits)
+        temp //= 10
+
+    return total == n
+
+n = int(input())
+
+if is_armstrong(n):
+    print("Armstrong")
+else:
+    print("Not Armstrong")
